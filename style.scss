@@ -1,0 +1,35 @@
+$card-color:  #ff6b6b, #4abf, #51f675;
+$text-color:  blue;
+$white: white;
+$radius: 16px;
+
+@mixin center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+@mixin buttonSyle($bgcolor){
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: $bgcolor;
+    color: $white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+
+
+
+
+&:hover{
+    transform: translateY(-3px);
+    background-color: darken($bgcolor,10%);
+}}
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;       
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
